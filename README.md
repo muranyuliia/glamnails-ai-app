@@ -1,0 +1,1 @@
+# glamnails-ai-app
