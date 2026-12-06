@@ -19,7 +19,7 @@ android {
 
         // Адреса backend. 10.0.2.2 — хост-машина з емулятора Android.
         // Для фізичного телефона замініть на локальну IP ноутбука, напр. http://192.168.0.105:8000/
-        buildConfigField("String", "API_BASE_URL", "\"http://10.0.2.2:8000/\"")
+        buildConfigField("String", "API_BASE_URL", "\"http://127.0.0.1:8000/\"")
     }
 
     buildTypes {
