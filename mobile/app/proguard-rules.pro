@@ -1,0 +1,1 @@
+-keep class com.glamnails.ai.data.remote.dto.** { *; }

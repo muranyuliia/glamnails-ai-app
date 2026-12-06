@@ -1,0 +1,17 @@
+{
+  "note": "Контрольний набір AI-компонента. Дані синтетичні. category: typical | edge | invalid. legacy=true — приклад базової функції з ЛР2 (перевірка регресії).",
+  "cases": [
+    {"id": "T1", "category": "typical", "legacy": true,  "description": "ніжний бежевий френч на весілля", "length": "medium", "occasion": "wedding", "removal_needed": false, "expected_style": "french"},
+    {"id": "T2", "category": "typical", "legacy": true,  "description": "градієнт від темного до світлого", "length": "long", "occasion": "party", "removal_needed": true, "expected_style": "gradient"},
+    {"id": "T3", "category": "typical", "legacy": true,  "description": "мінімалізм, тонкі лінії, нічого зайвого", "length": "short", "occasion": "work", "removal_needed": false, "expected_style": "minimal"},
+    {"id": "T4", "category": "typical", "legacy": true,  "description": "яскравий арт з квітами намальованими вручну", "length": "long", "occasion": "party", "removal_needed": false, "expected_style": "bright_art"},
+    {"id": "T5", "category": "typical", "legacy": true,  "description": "класичний червоний лак без дизайну", "length": "short", "occasion": "everyday", "removal_needed": true, "expected_style": "classic"},
+    {"id": "T6", "category": "typical", "legacy": false, "description": "матовий бордо без блиску", "length": "medium", "occasion": "everyday", "removal_needed": false, "expected_style": "matte"},
+    {"id": "T7", "category": "typical", "legacy": false, "description": "новорічні блискітки на двох пальцях", "length": "medium", "occasion": "party", "removal_needed": false, "expected_style": "glitter"},
+    {"id": "T8", "category": "typical", "legacy": false, "description": "спокійний тілесний тон, майже прозоре покриття", "length": "short", "occasion": "work", "removal_needed": false, "expected_style": "nude"},
+    {"id": "E1", "category": "edge", "legacy": false, "description": "френч", "length": "short", "occasion": "work", "removal_needed": false, "expected_style": "french"},
+    {"id": "E2", "category": "edge", "legacy": false, "description": "хочу щось гарне на свято, довіряю майстру", "length": "medium", "occasion": "party", "removal_needed": false, "expected_style": "unknown"},
+    {"id": "N1", "category": "invalid", "legacy": false, "description": "   ", "length": "short", "occasion": "work", "removal_needed": false, "expected_style": "validation_error"},
+    {"id": "N2", "category": "invalid", "legacy": false, "description": "1234567890 !!!", "length": "short", "occasion": "work", "removal_needed": false, "expected_style": "validation_error"}
+  ]
+}

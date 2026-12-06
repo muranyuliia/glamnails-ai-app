@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+backend/eval/results.csv
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.cxx/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Моделі не версіонуються: відтворюються командою python ml/train_model.py
+# (розкоментуйте наступний рядок, якщо не хочете комітити артефакти)
+# backend/ml/artifacts/*.joblib

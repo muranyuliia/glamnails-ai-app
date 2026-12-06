@@ -1,0 +1,37 @@
+{
+  "v1": {
+    "version": "v1",
+    "algorithm": "TF-IDF(char_wb 3-5) + MultinomialNB(alpha=0.2)",
+    "library": "scikit-learn",
+    "classes": [
+      "bright_art",
+      "classic",
+      "french",
+      "gradient",
+      "minimal"
+    ],
+    "train_size": 328,
+    "test_size": 82,
+    "holdout_accuracy": 1.0,
+    "random_state": 42
+  },
+  "v2": {
+    "version": "v2",
+    "algorithm": "TF-IDF(char_wb 3-5) + MultinomialNB(alpha=0.2)",
+    "library": "scikit-learn",
+    "classes": [
+      "bright_art",
+      "classic",
+      "french",
+      "glitter",
+      "gradient",
+      "matte",
+      "minimal",
+      "nude"
+    ],
+    "train_size": 512,
+    "test_size": 128,
+    "holdout_accuracy": 0.9922,
+    "random_state": 42
+  }
+}
